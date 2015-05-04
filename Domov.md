@@ -12,3 +12,4 @@ Avtorja:
 Mentor: 
   Marko Kastelic, prof.
  
+Aplikacija deluje v Wordpress-u in za podatkovne baze uporablja programski jezik MySql. Za vspostavitev strežnika smo uporabili xampp strežnik.
