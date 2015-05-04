@@ -6,7 +6,7 @@
 Razred: R 4. A
 
 Avtorja: 
-  Matej Jurko: ER model in SQL koda
+Matej Jurko: ER model in SQL koda
   Jan Coso: Wordpress in PHP koda
   
 Mentor: 
