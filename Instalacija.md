@@ -1,0 +1,7 @@
+V dat. sta 2 razlicni bazi:
+* wordpress
+* sistemska baza
+
+Navodila:
+1. naredi bazo z imenom "wordpress" in uvozi podatke iz baze
+2. uvozi istemsko bazo v bazo wordpress
